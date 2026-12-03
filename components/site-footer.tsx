@@ -15,7 +15,7 @@ export function SiteFooter() {
                 <span className="text-[10px] tracking-[0.2em] text-muted-foreground">TREMELSTATESJONES.COM</span>
               </span>
             </div>
-            <p className="font-serif text-xl font-semibold">{'“Change your view...”'}</p>
+            <p className="font-serif text-xl font-semibold">Change your view...</p>
             <p className="text-sm leading-relaxed text-muted-foreground">
               Official Hub of Tremel States-Jones · TremelStatesJones.com
             </p>

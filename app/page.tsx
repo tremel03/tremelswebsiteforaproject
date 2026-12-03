@@ -43,9 +43,10 @@ export default function HomePage() {
             <div className="flex flex-col gap-6">
               <Eyebrow>Official Digital Headquarters</Eyebrow>
               <h1 className="font-serif text-5xl font-bold uppercase leading-[0.95] tracking-tight text-balance md:text-7xl">
-                Tremel States-Jones
-              </h1>
-              <p className="text-base leading-relaxed text-muted-foreground">
+  Tremel States-Jones
+  </h1>
+  <p className="text-sm font-semibold uppercase tracking-[0.2em]">Now on GitHub</p>
+  <p className="text-base leading-relaxed text-muted-foreground">
                 Founder · B.S. Kinesiology Graduate · Professional Athlete · Former Division I Athlete
               </p>
               <p className="leading-relaxed text-pretty">
